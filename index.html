@@ -66,8 +66,8 @@
     }
 
     .avatar-ring {
-      width: 96px;
-      height: 96px;
+      width: 104px;
+      height: 104px;
       margin: 0 auto 18px;
       border-radius: 50%;
       padding: 3px;
@@ -80,13 +80,18 @@
       height: 100%;
       border-radius: 50%;
       background: #081020;
+      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 2rem;
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      color: var(--gold-light);
+    }
+
+    .avatar-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
     }
 
     .name {
@@ -258,7 +263,9 @@
 <body>
   <main class="card">
     <div class="avatar-ring">
-      <div class="avatar-inner">ME</div>
+      <div class="avatar-inner">
+        <img src="assets/mostafa.jpg" alt="Mostafa El-Hayes" />
+      </div>
     </div>
 
     <h1 class="name">Mostafa El-Hayes</h1>
